@@ -161,8 +161,8 @@ The pilot was one MaxOne Plus chip scanned in brightfield, Hoechst (the DAPI cha
   | Candidate | Hoechst ρ | Hoechst AUC | βIII-tubulin ρ | βIII-tubulin AUC | Spikes in emptiest 10% |
   |---|---|---|---|---|---|
   | **winner** (now "identity") | **+0.34** | **0.71** | **+0.29** | **0.68** | **1.9%** |
-  | flip x | +0.04 | 0.52 | −0.03 | 0.49 | 9.1% |
-  | flip y | +0.07 | 0.54 | +0.02 | 0.51 | 7.9% |
+  | flip x | +0.04 | 0.52 | −0.03 | 0.49 | 9.3% |
+  | flip y | +0.07 | 0.54 | +0.02 | 0.51 | 8.2% |
   | rotate 180 | −0.02 | 0.49 | −0.09 | 0.44 | 9.2% |
 
 - **The winner holds against a null of randomly shifted placements:** z = 8.2 / 7.0 / 4.3 at 8 / 15 / 40 µm smoothing.
