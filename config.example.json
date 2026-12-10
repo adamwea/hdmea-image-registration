@@ -1,0 +1,11 @@
+{
+  "image_dir": "/path/to/scanner export",
+  "channels": {
+    "bf": "<brightfield scan>/<scan name>.tiff",
+    "dapi": "<DAPI scan>/<scan name>.tiff",
+    "cy5": "<CY5 scan>/<scan name>.tiff"
+  },
+  "array_bbox_px": [0, 10000, 0, 5000],
+  "chip_orientation": "rot270",
+  "recording": "/path/to/AxonTracking/000031/data.raw.h5"
+}

@@ -1,0 +1,15 @@
+name: hdmea-image-registration
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - scikit-image
+  - tifffile
+  - imagecodecs
+  - matplotlib
+  - pillow
+  - jupyterlab
+  - ipywidgets
+  - ipykernel
+  - h5py
